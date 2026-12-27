@@ -83,7 +83,7 @@ Though speaking of memes, I also have a bunch of bookmarks around next generatio
 
 - The Insane Clown Posse have possibly the most clever marketing ever around their [Miracles video and How Magnets Work](http://knowyourmeme.com/memes/fcking-magnets-how-do-they-work).*“I know this sounds crazy, but I’m being as honest as I can: We planned all this out.”* Or maybe he’s lying.
 - For a different technique: [Groupon CEO Andrew Mason: “I Decided To Set The Bar Very Low And Make Up Lies About Myself That Make Me Sound Lame”  
-  ](Groupon%20CEO%20Andrew%20Mason:%20%22I%20Decided%20To%20Set%20The%20Bar%20Very%20Low%20And%20Make%20Up%20Lies%20About%20Myself%20That%20Make%20Me%20Sound%20Lame%22%20%20Read%20more:%20http://www.businessinsider.com/groupon-ceo-andrew-mason-i-decided-to-set-the-bar-very-low-and-make-up-lies-about-myself-that-make-me-sound-lame-2010-8)
+  ](http://www.businessinsider.com/groupon-ceo-andrew-mason-i-decided-to-set-the-bar-very-low-and-make-up-lies-about-myself-that-make-me-sound-lame-2010-8)
 - Or, more historically: How Viagra and related drugs were introduced to the scientific community through edgy marketing: [How (not) to communicate new scientific information: a memoir of the famous Brindley lectur](http://onlinelibrary.wiley.com/doi/10.1111/j.1464-410X.2005.05797.x/full)e
 - A big change in 2010 was increased optimization of headlines for social media. I saw evidence of this constantly. Here is a how-two: [Blogging by Numbers: How to Create Headlines That Get Retweeted](http://www.fourhourworkweek.com/blog/2010/08/30/popular-retweets)
 - Of course, those tweetable headlines make for questionable journalism. As the Columbia Journalism Review found: [Business Insider and Financial Press Sensationalism](http://www.cjr.org/the_audit/business_insider_and_sensation.php)
@@ -106,7 +106,7 @@ The use of data to drive new journalism was a big trend.
 If you are going to do journalism with data, visualization matters a great deal:
 
 - [A Tour Through the Visualization Zoo](http://queue.acm.org/detail.cfm?id=1805128)
-- Unfortunately visualization oriented startup [Verifiable](http://www.verifiable.com) had to shutdown because [customers were not interested in paying for the product](%20http://37signals.com/svn/posts/2682-the-creators-of-no-longer-with-us-products-explain-what-went-wrong).
+- Unfortunately visualization oriented startup [Verifiable](http://www.verifiable.com) had to shutdown because [customers were not interested in paying for the product](http://37signals.com/svn/posts/2682-the-creators-of-no-longer-with-us-products-explain-what-went-wrong).
 - But you can get [Sparklines in Microsoft Excel](https://office2010.microsoft.com/en-us/excel-help/use-sparklines-to-show-data-trends-HA010354892.aspx)
 - And [IBM Research’s Many Eyes](http://www-958.ibm.com/software/data/cognos/manyeyes/)
 - Quantitative Brokers has a great [visualization of market microstructure on the CME](http://quantitativebrokers.com/learn/)
