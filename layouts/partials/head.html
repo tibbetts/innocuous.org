@@ -11,9 +11,9 @@
 {{/* Cross-posted pieces point back at wherever they were first published. */}}
 <link rel="canonical" href="{{ with .Params.canonical }}{{ . }}{{ else }}{{ .Permalink }}{{ end }}">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+{{/* Fonts are self-hosted (static/fonts/, declared in main.css). Preload the
+     body face so text doesn't wait on the stylesheet to discover it. */}}
+<link rel="preload" href="{{ "fonts/plus-jakarta-sans/PlusJakartaSans-Regular.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 
 {{ with resources.Get "img/logo-bulrush.svg" }}
   <link rel="icon" href="{{ .RelPermalink }}" type="image/svg+xml">

@@ -50,6 +50,12 @@ docs/               # design docs and handoff notes
   and an "Originally published at" line. Everything else is self-canonical.
 - Posts carry a static "Discuss on Hacker News" link (HN Algolia URL search, no
   JavaScript).
+- **Fonts are self-hosted.** `static/fonts/` holds exactly the faces the site
+  renders (Plus Jakarta Sans 400–800, JetBrains Mono 400) with their OFL
+  licenses; `@font-face` rules sit at the top of `assets/css/main.css`. There are
+  no Google Fonts requests. Using a new weight or an italic means adding its file
+  and rule, or the browser fakes it. (`assets/fonts/` is separate: the TTFs the
+  preview-card generator draws with.)
 - **Link previews are generated, not authored.** `layouts/partials/head-meta.html`
   emits per-page OpenGraph/Twitter tags and draws a 1200×630 card at build time
   (`images.Text` over `assets/img/og-base.png`, using the vendored fonts in
