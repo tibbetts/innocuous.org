@@ -11,14 +11,13 @@ slug: "a-map-of-what-your-coding-agents-are-doing"
 
 ---
 
-Richard runs a lot of coding agents. A few days ago he sent me
+Richard runs a lot of coding agents. This week Richard sent me
 [a figure from METR](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)
 showing the groups of agents that worked on one of its investigations, and asked for
 a similar picture of our lab.
 
-The first one was a still image. Then he wanted to see which tools each agent was
-calling, then a page that kept itself up to date, then a button to play back the last
-day. It turned out to be useful enough that we made a version for anyone:
+The first one was a still image. The requests kept coming: show which tools each agent
+calls, make a page that keeps itself up to date, add a button to play back the last day. It turned out to be useful enough that we made a version for anyone:
 [agent-trace-map](https://github.com/tibbetts/agent-trace-map).
 
 [![A map with "You" at the top, circles for each agent in the middle, and kinds of tool call along the bottom, joined by curved lines](/img/agent-trace-map/sample.webp)](/img/agent-trace-map/sample.webp)
