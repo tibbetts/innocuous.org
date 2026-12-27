@@ -1,0 +1,10 @@
+# Internal links that are known to be broken and cannot be fixed, so the
+# deploy check (check_site.py) lets them through. One per line:
+#
+#   page | url as written in the built HTML | reason
+#
+# Before adding a line, try to fix the link: point it at the page it meant.
+# Only list a link here when there is no obvious target. The check prints a
+# note when a line stops matching anything; delete it then.
+
+/articles/2010/12/27/book-review-early-exits-exit-strategies-for-entrepreneurs-and-angel-investors/ | %3Ca%20href= | Broken in the 2010 original: the WordPress capture has <a href="&lt;a href="> wrapped around the book-cover image, a mangled paste with no recoverable target.

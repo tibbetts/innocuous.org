@@ -53,6 +53,15 @@ jobs:
             --minify \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
 
+      # Stops the deploy if any internal link, image or #anchor in the built
+      # site is broken, or if an old WordPress address, alias or the RSS feed
+      # has gone missing. See tools/link-check/ (outside links are a separate,
+      # manual run: add --external).
+      - name: Check links and old addresses
+        run: |
+          python3 tools/link-check/check_site.py public \
+            --base-url "${{ steps.pages.outputs.base_url }}/"
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

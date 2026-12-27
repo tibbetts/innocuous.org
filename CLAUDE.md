@@ -23,8 +23,15 @@ Verify after any config or layout change:
 
 ```bash
 hugo --gc --minify
-ls public/articles/2015/05/01/startups-intellectual-property-boston-inn-of-courts/
+python3 tools/link-check/check_site.py public --base-url https://bulrushlabs.com/
 ```
+
+The deploy runs that same check after building and **will not deploy** if any
+internal link, image or `#anchor` is broken, or if an address in
+`tools/link-check/required-urls.txt` (old WordPress permalinks, category and
+tag pages, aliases, recovered uploads, the RSS feeds) is missing. A broken link
+with no obvious target goes in `tools/link-check/exceptions.txt` with a reason.
+Outside links are checked by hand: add `--external` (slow, not part of CI).
 
 ## Layout
 
