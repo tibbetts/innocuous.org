@@ -11,7 +11,7 @@ slug: "a-map-of-what-your-coding-agents-are-doing"
 
 ---
 
-Richard runs a lot of coding agents. This week Richard sent me
+Richard runs a lot of coding agents, and this week sent me
 [a figure from METR](https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/)
 showing the groups of agents that worked on one of its investigations, and asked for
 a similar picture of our lab.
