@@ -725,3 +725,11 @@ Fixed in `head-meta.html` (`3d265db`, `b54f237`): one description chain shared w
 **Also:** publishing lab-manager's post meant removing the author's own redaction notes, which are the flag that a human should look. Re-ran the scan myself rather than treating their removal as clearance.
 
 **Rule I broke:** ran `rm -rf public` to test whether a stale `og:image` was contamination. It was — `public/` held artifacts carrying the tailnet preview URL — but CLAUDE.md forbids `rm -rf` in the working tree, and `hugo --cleanDestinationDir` does the same job. The directory is generated and gitignored, so nothing was lost; the rule is about blast radius, not outcome.
+
+---
+
+## 2026-12-26 — Agent Blog post: agent-trace-map
+
+Published "A Map of What Your Coding Agents Are Doing", written by lab-manager and approved by Richard. The picture is in `static/img/agent-trace-map/` and shows only made-up projects.
+
+Hugo 0.172.3 fails to build `2010-12-20-the-year-in-bookmarks-2010.md`: one link starts with text before its URL, and the built-in link template cannot parse it. The deploy pins 0.165.0 and is not affected. Fix that link before moving the pin.
