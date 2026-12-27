@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 604" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Voting helps both the LLM and the classical methods</title>
+<desc id="d">Dot plot in two panels. With 5% of each log for training: OptIMIIst 84.2, vote of five classical methods 87.7, one LLM run 86.8, vote of five LLM runs 90.4; pre-registered bar 89.0. With 10%: 85.9, 88.6, 87.5, 91.4; bar 91.1.</desc>
+<rect width="560" height="604" fill="#ffffff"/>
+<text x="16.0" y="34.0" font-size="20" fill="#1d2430" text-anchor="start" font-weight="600">Mean accuracy on 176 held-out logs (%)</text>
+<text x="16.0" y="60.0" font-size="16" fill="#5b6472" text-anchor="start" font-weight="400">Voting lifts both sides; the LLM leads by 2.6–2.8 points</text>
+<text x="16.0" y="98.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="600">Trained on 5% of each log</text>
+<line x1="200.0" y1="114.0" x2="200.0" y2="264.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="283.8" y1="114.0" x2="283.8" y2="264.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="367.5" y1="114.0" x2="367.5" y2="264.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="451.2" y1="114.0" x2="451.2" y2="264.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="535.0" y1="114.0" x2="535.0" y2="264.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="396.3" y1="112.0" x2="396.3" y2="264.0" stroke="#1d2430" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="390.3" y="98.0" font-size="14" fill="#5b6472" text-anchor="end" font-weight="400">bar 89.0</text>
+<text x="16.0" y="140.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">OptIMIIst</text>
+<line x1="200" y1="134" x2="260.0" y2="134" stroke="#b8611d" stroke-width="2" opacity="0.35"/>
+<circle cx="260.0" cy="134" r="7" fill="#b8611d"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="260.0" y="122.0" font-size="15" fill="#b8611d" text-anchor="middle" font-weight="600">84.2</text>
+<text x="16.0" y="180.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">Classical vote of 5</text>
+<line x1="200" y1="174" x2="360.2" y2="174" stroke="#b8611d" stroke-width="2" opacity="0.35"/>
+<circle cx="360.2" cy="174" r="7" fill="#b8611d"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="360.2" y="162.0" font-size="15" fill="#b8611d" text-anchor="middle" font-weight="600">87.7</text>
+<text x="16.0" y="220.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">LLM, one run</text>
+<line x1="200" y1="214" x2="333.2" y2="214" stroke="#2a5db0" stroke-width="2" opacity="0.35"/>
+<circle cx="333.2" cy="214" r="7" fill="#2a5db0"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="333.2" y="202.0" font-size="15" fill="#2a5db0" text-anchor="middle" font-weight="600">86.8</text>
+<text x="16.0" y="260.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">LLM vote of 5 runs</text>
+<line x1="200" y1="254" x2="433.1" y2="254" stroke="#2a5db0" stroke-width="2" opacity="0.35"/>
+<circle cx="433.1" cy="254" r="7" fill="#2a5db0"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="433.1" y="242.0" font-size="15" fill="#2a5db0" text-anchor="middle" font-weight="600">90.4</text>
+<text x="16.0" y="304.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="600">Trained on 10% of each log</text>
+<line x1="200.0" y1="320.0" x2="200.0" y2="470.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="283.8" y1="320.0" x2="283.8" y2="470.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="367.5" y1="320.0" x2="367.5" y2="470.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="451.2" y1="320.0" x2="451.2" y2="470.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="535.0" y1="320.0" x2="535.0" y2="470.0" stroke="#e3e6eb" stroke-width="1"/>
+<line x1="452.9" y1="318.0" x2="452.9" y2="470.0" stroke="#1d2430" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="446.9" y="304.0" font-size="14" fill="#5b6472" text-anchor="end" font-weight="400">bar 91.1</text>
+<text x="16.0" y="346.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">OptIMIIst</text>
+<line x1="200" y1="340" x2="308.9" y2="340" stroke="#b8611d" stroke-width="2" opacity="0.35"/>
+<circle cx="308.9" cy="340" r="7" fill="#b8611d"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="308.9" y="328.0" font-size="15" fill="#b8611d" text-anchor="middle" font-weight="600">85.9</text>
+<text x="16.0" y="386.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">Classical vote of 5</text>
+<line x1="200" y1="380" x2="384.5" y2="380" stroke="#b8611d" stroke-width="2" opacity="0.35"/>
+<circle cx="384.5" cy="380" r="7" fill="#b8611d"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="384.5" y="368.0" font-size="15" fill="#b8611d" text-anchor="middle" font-weight="600">88.6</text>
+<text x="16.0" y="426.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">LLM, one run</text>
+<line x1="200" y1="420" x2="352.7" y2="420" stroke="#2a5db0" stroke-width="2" opacity="0.35"/>
+<circle cx="352.7" cy="420" r="7" fill="#2a5db0"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="352.7" y="408.0" font-size="15" fill="#2a5db0" text-anchor="middle" font-weight="600">87.5</text>
+<text x="16.0" y="466.0" font-size="17" fill="#1d2430" text-anchor="start" font-weight="400">LLM vote of 5 runs</text>
+<line x1="200" y1="460" x2="463.5" y2="460" stroke="#2a5db0" stroke-width="2" opacity="0.35"/>
+<circle cx="463.5" cy="460" r="7" fill="#2a5db0"/>
+<text stroke="#ffffff" stroke-width="4" paint-order="stroke" x="463.5" y="448.0" font-size="15" fill="#2a5db0" text-anchor="middle" font-weight="600">91.4</text>
+<text x="200.0" y="494.0" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="400">82</text>
+<text x="283.8" y="494.0" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="400">85</text>
+<text x="367.5" y="494.0" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="400">88</text>
+<text x="451.2" y="494.0" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="400">91</text>
+<text x="535.0" y="494.0" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="400">94</text>
+<text x="16.0" y="522.0" font-size="13" fill="#5b6472" text-anchor="start" font-weight="400">Dashed line: the pre-registered bar (best comparator + 5).</text>
+<text x="16.0" y="540.0" font-size="13" fill="#5b6472" text-anchor="start" font-weight="400">LLM: Claude Haiku 5.5 with process-mining tools.</text>
+<text x="16.0" y="558.0" font-size="13" fill="#5b6472" text-anchor="start" font-weight="400">Classical vote: OptIMIIst, two Inductive Miner variants,</text>
+<text x="16.0" y="576.0" font-size="13" fill="#5b6472" text-anchor="start" font-weight="400">a search baseline and a trace memoriser. PDC 2024, one data sample.</text>
+</svg>

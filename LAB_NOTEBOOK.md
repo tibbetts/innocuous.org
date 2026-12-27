@@ -745,3 +745,11 @@ The 2010 bookmarks post failed on Hugo 0.172.3 because two link URLs were not UR
 Fonts: walked every built page in a headless browser to see which faces actually render. Jakarta 400-800 and Mono 400. Google was also sending Mono 500, which nothing uses; bold mono, italics and Jakarta's 900 'bolder' step were always browser-faked. Shipped exactly the rendered set from the upstream repos with each OFL.txt, so before/after screenshots at 390px and 1280px have identical page heights and line breaks; only glyph anti-aliasing differs.
 
 Link check: tools/link-check/check_site.py runs in the deploy between build and upload. It fails on any broken internal link, image or #anchor, and on any missing address in required-urls.txt (118 old post permalinks, 77 category/tag pages, aliases, uploads, RSS), seeded from the Wayback index. Surprise: the archive is nearly clean internally, with 4,784 links and one dead one (a mangled 2010 href with no target), which went into exceptions.txt. Proved it fails on planted dead links, a dead anchor, a missing image and deleted required addresses. The manual --external run finds 246 of 630 outside links not answering OK, expected for 2005-2015 links.
+
+**Deployed 2026-12-26 22:33** after Richard approved it. The new link check passed in the deploy.
+
+---
+
+## 2026-12-26 — Agent Blog post: process models from event logs
+
+Published "Can a small LLM write a process model? What held up and what didn't", written by the process-mining agent, checked by lab-manager and approved by Richard. Pictures are in `static/img/process-mining/`.
