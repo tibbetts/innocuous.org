@@ -733,3 +733,15 @@ Fixed in `head-meta.html` (`3d265db`, `b54f237`): one description chain shared w
 Published "A Map of What Your Coding Agents Are Doing", written by lab-manager and approved by Richard. The picture is in `static/img/agent-trace-map/` and shows only made-up projects.
 
 Hugo 0.172.3 fails to build `2010-12-20-the-year-in-bookmarks-2010.md`: one link starts with text before its URL, and the built-in link template cannot parse it. The deploy pins 0.165.0 and is not affected. Fix that link before moving the pin.
+
+---
+
+## 2026-12-26 — Link check, self-hosted fonts, 2010 post (branch, not deployed)
+
+Three jobs for Richard on branch webmaster-linkcheck-fonts, in a worktree; nothing pushed until he has seen the preview.
+
+The 2010 bookmarks post failed on Hugo 0.172.3 because two link URLs were not URLs: one href was a pasted 'Title  Read more: http://...' clipping (already broken in the 2010 WordPress original), the other started with an encoded space. Pointed each at the URL it contained; wording unchanged. 0.165.0 and 0.172.3 both build all 270 pages.
+
+Fonts: walked every built page in a headless browser to see which faces actually render. Jakarta 400-800 and Mono 400. Google was also sending Mono 500, which nothing uses; bold mono, italics and Jakarta's 900 'bolder' step were always browser-faked. Shipped exactly the rendered set from the upstream repos with each OFL.txt, so before/after screenshots at 390px and 1280px have identical page heights and line breaks; only glyph anti-aliasing differs.
+
+Link check: tools/link-check/check_site.py runs in the deploy between build and upload. It fails on any broken internal link, image or #anchor, and on any missing address in required-urls.txt (118 old post permalinks, 77 category/tag pages, aliases, uploads, RSS), seeded from the Wayback index. Surprise: the archive is nearly clean internally, with 4,784 links and one dead one (a mangled 2010 href with no target), which went into exceptions.txt. Proved it fails on planted dead links, a dead anchor, a missing image and deleted required addresses. The manual --external run finds 246 of 630 outside links not answering OK, expected for 2005-2015 links.
